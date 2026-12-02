@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: petclinic
-          image: justinelk/spring-petclinic:3
+          image: <+artifact.image>
           ports:
             - name: http
               containerPort: 8080
