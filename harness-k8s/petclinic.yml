@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: petclinic
-          image: <+artifact.image>
+          image: {{ .Values.image }}
           ports:
             - name: http
               containerPort: 8080
